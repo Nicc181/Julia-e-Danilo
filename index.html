@@ -282,6 +282,11 @@
   .submit-btn{ width:100%; margin-top: 1.4rem; padding: 12px; font-size: 14px; justify-content:center; }
   .confirm-msg{ display:none; text-align:center; padding: 1rem; color: var(--emerald-deep); font-size: 14px; margin-top: 1rem; }
   .status{ font-size: 12px; color: var(--ink-soft); margin-top: 0.6rem; }
+  .rsvp-choices{ display:none; margin-top: 0.75rem; padding: 12px; border: 1px solid var(--card-line); border-radius: 8px; }
+  .rsvp-choices p{ font-size: 13px; margin: 0 0 8px; color: var(--ink-soft); }
+  .rsvp-choice{ display:block; width:100%; margin: 6px 0; border: 1px solid var(--card-line); border-radius: 8px; padding: 10px; background: transparent; font: inherit; font-size: 14px; color: var(--emerald-deep); cursor:pointer; transition: all .2s ease; }
+  .rsvp-choice:hover{ border-color: var(--gold); background: var(--gold-soft); }
+  .rsvp-choice.none{ color: var(--ink-soft); font-size: 12px; }
   .form-error{ display:none; color: #B3492F; font-size: 12px; margin: 6px 0 0; }
 
   /* ---------- CONTRIBUIÇÃO / PIX ---------- */
@@ -305,10 +310,10 @@
   }
   .photo-caption{ font-size: 11px; color: var(--ink-soft); margin-top: 4px; text-align:center; line-height:1.3; }
   .photo-name{ font-size: 11px; color: var(--emerald-deep); font-weight: 500; margin-bottom: 4px; text-align:center; }
-  .photo-item{ position:relative; }
+  .photo-item{ text-align:center; }
   .photo-item .photo-delete{
-    position:absolute; top:4px; right:4px; background: rgba(179,73,47,0.85); color:#fff; border:none;
-    border-radius: 6px; font-size: 10px; padding: 3px 6px; cursor:pointer;
+    display:inline-block; background: rgba(179,73,47,0.85); color:#fff; border:none;
+    border-radius: 6px; font-size: 10px; padding: 3px 8px; cursor:pointer; margin-bottom: 6px;
   }
   .photo-thumb-btn{ border:none; padding:0; margin:0; background:none; cursor:pointer; display:block; width:100%; }
   .lightbox-backdrop{
@@ -323,6 +328,19 @@
   .lightbox-close{
     position:absolute; top:18px; right:22px; color:#fff; font-size:28px; background:none; border:none; cursor:pointer;
     line-height:1;
+  }
+  .lightbox-nav{
+    position:absolute; top:50%; transform:translateY(-50%); background: rgba(255,255,255,0.12); color:#fff;
+    border:1px solid rgba(255,255,255,0.4); border-radius:50%; width:44px; height:44px; font-size:24px;
+    cursor:pointer; display:flex; align-items:center; justify-content:center; line-height:1; transition: background .2s ease;
+  }
+  .lightbox-nav:hover{ background: rgba(255,255,255,0.28); }
+  .lightbox-prev{ left: 14px; }
+  .lightbox-next{ right: 14px; }
+  @media (max-width:600px){
+    .lightbox-nav{ width:38px; height:38px; font-size:20px; }
+    .lightbox-prev{ left:6px; }
+    .lightbox-next{ right:6px; }
   }
   .footer-note{
     display:flex; justify-content:center; font-size: 11px; color: var(--ink-soft); letter-spacing: 0.08em; text-transform: uppercase;
@@ -405,7 +423,7 @@
     <div class="hero">
       <p class="eyebrow">Guardem a data</p>
       <div class="names-row">
-        <span class="names shimmer-gold">Júlia Costa Vanderley</span>
+        <span class="names shimmer-gold">Júlia da Costa Vanderley</span>
         <span class="amp">&amp;</span>
         <span class="names shimmer-gold">Danilo Ferreira</span>
       </div>
@@ -446,13 +464,17 @@
 </div>
 
 <!-- ---- TAB: HISTÓRIA ---- -->
-<!-- EDITE AQUI: texto de exemplo, substitua pela história real do casal -->
 <div class="tabpanel" id="tab-historia">
   <div class="section">
     <h2>Como tudo começou</h2>
     <div class="story-text">
-      <p>[Espaço reservado — conte aqui como Júlia e Danilo se conheceram: onde, quando, e o que tornou aquele encontro especial.]</p>
-      <p>[Espaço reservado — um momento marcante da relação: uma viagem, um desafio superado juntos, ou o que fez vocês perceberem que era pra sempre.]</p>
+      <p>Como nos conhecemos! Contado a partir de Júlia!</p>
+      <p>Eu e o Danilo nos conhecemos em janeiro de 2023, durante uma missão para atendimento na cidade de Laranjal Paulista. Na ocasião, não conversamos e, confesso, não me lembro de tê-lo visto. Mas, como eu sempre digo, brincando: ele me viu e não me esqueceu!</p>
+      <p>Cerca de 1 ano e 8 meses depois, em setembro de 2024, recebi um pedido dele para me seguir no Instagram e, momentos depois, um amigo em comum me mandou mensagem perguntando se podia passar o meu contato para ele. É claro que aceitei a solicitação e disse a esse amigo que poderia passar o meu contato.</p>
+      <p>Depois de um mês de muita conversa, saímos pela primeira vez. Apesar do nervosismo, a conversa fluiu, e continuamos conversando e nos encontrando por cerca de 6 meses.</p>
+      <p>Durante este período, o Danilo se mostrou gentil, amoroso, cuidadoso e um ótimo ouvinte.</p>
+      <p>Relembrando esse tempo, vêm à memória os buquês de flores, os chocolates e até os remédios que ele mandava entregar na minha casa, gestos que demonstravam todo o cuidado e o amor que sentia por mim. Sem dúvida, eu me senti amada desde os primeiros meses em que nos conhecemos.</p>
+      <p>Após muitas conversas e encontros, o pedido de namoro veio no dia 22 de fevereiro de 2025. E cá estamos nós, rumo ao altar.</p>
       <p>Como foi o pedido de casamento! Contado a partir de Danilo!</p>
       <p>Posso dizer que aquilo que não havia subido à minha mente nem descido ao meu coração foi o que Deus fez!! No meio de 2025, surgiu o convite dos meus sogros para irmos à Europa. 
       Naquele momento, eu já sabia que poderia aproveitar essa viagem para pedir a Júlia em casamento.</p>
@@ -488,8 +510,12 @@
     <h2>Confirmar presença</h2>
     <form id="rsvp-form">
       <label for="rsvp-name">Nome</label>
-      <input type="text" id="rsvp-name" placeholder="Seu nome (como está no convite)" required>
-      <p class="form-error" id="rsvp-name-error">Não encontramos esse nome na lista de convidados. Confira a grafia ou fale com os noivos 💌</p>
+      <input type="text" id="rsvp-name" placeholder="Seu nome" autocomplete="name" required>
+      <p class="form-error" id="rsvp-name-error">Não encontramos esse nome na lista de convidados. Se o convite veio para a sua família, digite o nome de quem aparece no convite. Se ainda assim não der, fale com os noivos 💌</p>
+      <div class="rsvp-choices" id="rsvp-choices">
+        <p>Encontramos mais de um convite com esse nome. Qual é o seu?</p>
+        <div id="rsvp-choices-list"></div>
+      </div>
 
       <label>Você vai?</label>
       <div class="radio-row" id="rsvp-attend">
@@ -539,11 +565,15 @@
 
 <!-- ---- TAB: PRESENTES ---- -->
 <div class="tabpanel hidden" id="tab-presentes">
-  <!-- EDITE AQUI: substitua pelos itens reais que o casal gostaria de receber -->
-  <div class="section">
+  <!-- Lista de presentes na Camicado -->
+  <div class="section" style="text-align:center;">
     <h2>Lista de presentes</h2>
     <div class="story-text">
-      <p>[Espaço reservado — liste aqui os itens que Júlia e Danilo gostariam de receber para o novo lar: eletrodomésticos, utensílios, decoração ou qualquer coisa especial.]</p>
+      <p>Montamos nossas listas de presentes com carinho, pensando no nosso novo lar. Em qualquer uma das lojas abaixo, você escolhe o presente, paga direto pelo site e ele chega até nós. 🎁</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:10px; align-items:center; margin-top:0.75rem;">
+      <a class="btn" href="https://lista.camicado.com.br/juliaedanilo09.07.2027" target="_blank" rel="noopener" style="min-width:200px; text-align:center;">Lista na Camicado</a>
+      <a class="btn" href="https://site.lejour.com.br/lista-de-presentes/julia-e-danilo2027" target="_blank" rel="noopener" style="min-width:200px; text-align:center;">Lista na Lejour</a>
     </div>
   </div>
 
@@ -552,11 +582,11 @@
       <path d="M17 30C17 30 0 19.5 0 8.8C0 3.9 4 0 8.7 0C11.9 0 14.8 1.7 17 4.6C19.2 1.7 22.1 0 25.3 0C30 0 34 3.9 34 8.8C34 19.5 17 30 17 30Z" fill="var(--gold)"/>
     </svg>
     <h2 style="text-align:center;">Contribuição via Pix</h2>
-    <p class="pix-message">Se preferirem contribuir de outra forma, ficaremos muito gratos. Cada gesto, do tamanho que for, ajuda Júlia e Danilo a construírem os primeiros passos dessa nova vida a dois.</p>
+    <p class="pix-message">Se preferirem contribuir de outra forma, ficaremos muito agradecidos. Cada gesto nos ajudará a construir os primeiros passos da nossa vida a dois.</p>
 
     <!-- EDITE AQUI: substitua pela chave pix real -->
     <div class="pix-key-box">
-      <span id="pix-key-text">CHAVE-PIX-A-DEFINIR</span>
+      <span id="pix-key-text" data-copy="11981790393">Celular: (11) 98179-0393</span>
       <button class="btn gold" id="pix-copy-btn" type="button">Copiar</button>
     </div>
     <p class="pix-copy-status" id="pix-copy-status">Chave copiada!</p>
@@ -575,6 +605,8 @@
 <!-- =============== PAINEL DO ADMINISTRADOR =============== -->
 <div class="lightbox-backdrop" id="photo-lightbox">
   <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Fechar">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Próxima foto">&#8250;</button>
   <div>
     <img id="lightbox-img" src="" alt="">
     <p class="lightbox-caption" id="lightbox-caption"></p>
@@ -719,41 +751,201 @@
     opts.forEach(function(o){ o.classList.toggle('active', o.getAttribute('data-value') === 'sim'); });
   }
 
-  // Lista de convidados autorizados (definida pelos noivos/admin no painel)
-  var authorizedGuestList = null; // null = ainda não carregou / não configurado
+  // ============ BUSCA TOLERANTE NA LISTA DE CONVIDADOS ============
+  // Cada linha da lista é um "convite" (ex.: "Tio Elias e Tia Marinalda", "Daniel e Família").
+  // O convidado digita o próprio nome do jeito que quiser; o sistema encontra o convite certo
+  // mesmo com acentos, grafias diferentes (Thiago/Tiago, Raphael/Rafael, Izabelly/Isabeli),
+  // títulos (Tio, Tia, Vovó), sobrenome a mais, apelido ou só o nome do(a) parceiro(a).
+  // Apelidos extras podem ser escritos entre parênteses na lista: "Tio Zé e Tia Jô (José, Joana)".
+
+  var GUEST_TITLES = ['tio','tia','vovo','vova','vo','avo','ava','primo','prima','dona','dom','seu','sr','sra','senhor','senhora','dr','dra','pastor','pastora','papai','mamae','pai','mae','padrinho','madrinha'];
+  var GUEST_STOPWORDS = ['e','de','da','do','das','dos','com','a','o'];
+  // Apelidos comuns -> nome "oficial" (os dois lados passam a valer)
+  var GUEST_NICKNAMES = {
+    'ze':'jose','zeca':'jose','ju':'julia','dani':'daniela','gabi':'gabriela','bia':'beatriz',
+    'cadu':'carlos','chico':'francisco','fran':'francisco','rafa':'rafael','gui':'guilherme',
+    'manu':'emanuele','lu':'luciana','tati':'tatiana','paty':'patricia','pati':'patricia',
+    'cris':'cristina','nando':'fernando','beto':'roberto','juca':'jose','duda':'eduarda',
+    'mari':'mariana','leo':'leonardo','teo':'teodoro','vivi':'viviane','fefe':'fernanda'
+  };
+
   function normalizeName(str){
-    return String(str).normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+    return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase().replace(/[^a-z\s]/g, ' ').replace(/\s+/g, ' ').trim();
   }
+
+  // "Som" aproximado do nome em português: Thiago = Tiago, Raphael = Rafael, Kayenne = Caiene...
+  function phoneticKey(tok){
+    var t = tok;
+    t = t.replace(/ph/g, 'f').replace(/th/g, 't').replace(/ch/g, 'x')
+         .replace(/sh/g, 'x').replace(/([^cln])h/g, '$1').replace(/^h/, '')
+         .replace(/y/g, 'i').replace(/w/g, 'v').replace(/k/g, 'c').replace(/cq/g, 'q')
+         .replace(/qu([ei])/g, 'c$1').replace(/ss/g, 's').replace(/z/g, 's')
+         .replace(/(.)\1+/g, '$1');
+    t = t.replace(/e$/, 'i');
+    return t;
+  }
+
+  function editDistance(a, b){
+    if (a === b) return 0;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++){
+      cur = [i];
+      for (j = 1; j <= b.length; j++){
+        cur[j] = Math.min(prev[j] + 1, cur[j-1] + 1, prev[j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+      }
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+
+  // 3 = igual (no som), 2 = parecido (erro de digitação), 0 = diferente
+  function tokenSimilarity(a, b){
+    if (!a || !b) return 0;
+    var na = GUEST_NICKNAMES[a] || a, nb = GUEST_NICKNAMES[b] || b;
+    var pa = phoneticKey(na), pb = phoneticKey(nb);
+    if (pa === pb) return 3;
+    var shortest = Math.min(pa.length, pb.length);
+    var allowed = shortest <= 4 ? 0 : (shortest <= 7 ? 1 : 2);
+    if (pa[0] === pb[0] && editDistance(pa, pb) <= allowed) return 2;
+    return 0;
+  }
+
+  function nameTokens(str){
+    return normalizeName(str).split(' ').filter(function(t){
+      return t && GUEST_TITLES.indexOf(t) === -1 && GUEST_STOPWORDS.indexOf(t) === -1
+        && t !== 'familia' && t !== 'filhos' && t !== 'filhas';
+    });
+  }
+
+  // Transforma uma linha da lista em pessoas: "Tio Elias e Tia Marinalda" -> [[elias],[marinalda]]
+  function parseInvite(label){
+    var raw = String(label || '');
+    var aliasPart = '';
+    var paren = raw.match(/\(([^)]*)\)/);
+    if (paren) { aliasPart = paren[1]; raw = raw.replace(paren[0], ' '); }
+    raw = raw.replace(/^\s*\d+\s*[-–—.)]\s*/, '');
+    var people = normalizeName(raw).split(/\s+e\s+|\s*,\s*/).map(nameTokens).filter(function(p){ return p.length; });
+    if (aliasPart) {
+      aliasPart.split(/[,;\/]/).map(nameTokens).forEach(function(p){ if (p.length) people.push(p); });
+    }
+    return { label: String(label), display: raw.trim(), people: people };
+  }
+
+  function scoreInvite(typed, invite){
+    var best = 0;
+    invite.people.forEach(function(person){
+      // O primeiro nome digitado precisa bater com o nome dessa pessoa do convite
+      var first = Math.max(tokenSimilarity(typed[0], person[0]), 0);
+      if (!first) {
+        // nome composto: "Emília" para "Maria Emília"
+        for (var k = 1; k < person.length; k++){
+          if (tokenSimilarity(typed[0], person[k]) === 3) { first = 2; break; }
+        }
+      }
+      if (!first) return;
+      var score = first;
+      var extras = typed.slice(1);
+      var surnames = person.slice(1);
+      if (extras.length && surnames.length) {
+        var hit = extras.some(function(x){ return surnames.some(function(s){ return tokenSimilarity(x, s); }); });
+        score += hit ? 1 : -1; // "Lucas Ortiz" ajuda a separar dos outros Lucas
+      }
+      // Digitou também o nome do(a) parceiro(a)? Ex.: "Elias e Rose"
+      invite.people.forEach(function(other){
+        if (other === person) return;
+        if (extras.some(function(x){ return tokenSimilarity(x, other[0]); })) score += 1;
+      });
+      if (score > best) best = score;
+    });
+    return best;
+  }
+
+  // Retorna os convites mais prováveis (vazio = não encontrado; 2+ = convidado escolhe)
+  function findInvites(typedName, inviteList){
+    var typed = nameTokens(typedName);
+    if (!typed.length) return [];
+    var scored = inviteList.map(function(inv){ return { invite: inv, score: scoreInvite(typed, inv) }; })
+      .filter(function(s){ return s.score >= 2; });
+    if (!scored.length) return [];
+    var top = Math.max.apply(null, scored.map(function(s){ return s.score; }));
+    return scored.filter(function(s){ return s.score >= top - 0.5; })
+      .sort(function(a, b){ return b.score - a.score; })
+      .map(function(s){ return s.invite; });
+  }
+
+  // Lista de convidados autorizados (definida pelos noivos/admin no painel)
+  var authorizedInvites = null; // null = ainda não carregou / não configurado
   function loadAuthorizedGuestList(){
     if (!SHEETS_ENDPOINT || SHEETS_ENDPOINT.indexOf('http') !== 0) return;
     fetch(SHEETS_ENDPOINT + '?type=guestlist')
       .then(function(r){ return r.json(); })
-      .then(function(list){ authorizedGuestList = (list || []).map(function(g){ return g.name; }); })
+      .then(function(list){
+        authorizedInvites = (list || []).map(function(g){ return parseInvite(g.name); })
+          .filter(function(inv){ return inv.people.length; });
+      })
       .catch(function(err){ console.error('Não foi possível carregar a lista de convidados:', err); });
   }
   loadAuthorizedGuestList();
+
+  function hideChoices(){
+    document.getElementById('rsvp-choices').style.display = 'none';
+    document.getElementById('rsvp-choices-list').innerHTML = '';
+  }
+  document.getElementById('rsvp-name').addEventListener('input', function(){
+    hideChoices();
+    document.getElementById('rsvp-name-error').style.display = 'none';
+  });
+
+  function showChoices(matches, typedName){
+    var listEl = document.getElementById('rsvp-choices-list');
+    listEl.innerHTML = '';
+    matches.forEach(function(inv){
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'rsvp-choice';
+      b.textContent = inv.display;
+      b.addEventListener('click', function(){ hideChoices(); sendRsvp(typedName, inv); });
+      listEl.appendChild(b);
+    });
+    var none = document.createElement('button');
+    none.type = 'button'; none.className = 'rsvp-choice none';
+    none.textContent = 'Nenhum desses é o meu convite';
+    none.addEventListener('click', function(){
+      hideChoices();
+      document.getElementById('rsvp-name-error').style.display = 'block';
+    });
+    listEl.appendChild(none);
+    document.getElementById('rsvp-choices').style.display = 'block';
+  }
 
   document.getElementById('rsvp-form').addEventListener('submit', function(e){
     e.preventDefault();
     var name = document.getElementById('rsvp-name').value.trim();
     if (!name) return;
     var nameError = document.getElementById('rsvp-name-error');
+    nameError.style.display = 'none';
+    hideChoices();
 
     // Só valida contra a lista se ela já carregou e tem pelo menos um nome cadastrado.
-    if (authorizedGuestList && authorizedGuestList.length) {
-      var isAuthorized = authorizedGuestList.some(function(g){ return normalizeName(g) === normalizeName(name); });
-      if (!isAuthorized) {
-        nameError.style.display = 'block';
-        return;
-      }
+    if (authorizedInvites && authorizedInvites.length) {
+      var matches = findInvites(name, authorizedInvites);
+      if (!matches.length) { nameError.style.display = 'block'; return; }
+      if (matches.length > 1) { showChoices(matches, name); return; }
+      sendRsvp(name, matches[0]);
+      return;
     }
-    nameError.style.display = 'none';
+    sendRsvp(name, null);
+  });
 
+  function sendRsvp(typedName, invite){
     var msg = document.getElementById('rsvp-msg').value.trim();
 
     var body = new URLSearchParams();
     body.append('action', 'confirm');
-    body.append('name', name);
+    // Registra com o nome EXATO do convite na lista, para bater com o painel dos noivos
+    body.append('name', invite ? invite.label : typedName);
+    body.append('typedName', typedName); // como a pessoa escreveu
     body.append('attending', attendValue);
     body.append('message', msg);
 
@@ -766,9 +958,10 @@
 
     document.getElementById('rsvp-form').style.display = 'none';
     var confirmMsgEl = document.getElementById('confirm-msg');
+    var who = invite ? ' (convite: ' + invite.display + ')' : '';
     confirmMsgEl.textContent = (attendValue === 'sim')
-      ? 'Confirmação recebida! Mal podemos esperar para celebrar com você.'
-      : 'Que pena que você não vai poder estar com a gente... você vai fazer falta! 💔';
+      ? 'Confirmação recebida' + who + '! Mal podemos esperar para celebrar com você.'
+      : 'Que pena que você não vai poder estar com a gente' + who + '... você vai fazer falta! 💔';
     confirmMsgEl.style.display = 'block';
 
     setTimeout(function(){
@@ -776,11 +969,12 @@
       document.getElementById('rsvp-form').style.display = 'block';
       resetRsvpForm();
     }, 5000);
-  });
+  }
 
   // ============ CONTRIBUIÇÃO / PIX ============
   document.getElementById('pix-copy-btn').addEventListener('click', function(){
-    var key = document.getElementById('pix-key-text').textContent;
+    var keyEl = document.getElementById('pix-key-text');
+    var key = keyEl.getAttribute('data-copy') || keyEl.textContent;
     navigator.clipboard.writeText(key).then(function(){
       var status = document.getElementById('pix-copy-status');
       status.style.display = 'block';
@@ -871,21 +1065,58 @@
     return match ? 'https://drive.google.com/thumbnail?id=' + match[0] + '&sz=w' + (size || 400) : url;
   }
 
-  function openLightbox(fullUrl, caption){
-    document.getElementById('lightbox-img').src = fullUrl;
-    document.getElementById('lightbox-caption').textContent = caption || '';
+  // ---- Lightbox com zoom e navegação entre fotos ----
+  var currentPhotos = [];
+  var currentPhotoIndex = -1;
+
+  function showCurrentPhoto(){
+    var p = currentPhotos[currentPhotoIndex];
+    if (!p) return;
+    document.getElementById('lightbox-img').src = driveThumb(p.url, 1600);
+    document.getElementById('lightbox-caption').textContent = p.caption || '';
+  }
+  function openLightbox(index){
+    currentPhotoIndex = index;
+    showCurrentPhoto();
     document.getElementById('photo-lightbox').classList.add('active');
   }
-
   function closeLightbox(){
     document.getElementById('photo-lightbox').classList.remove('active');
     document.getElementById('lightbox-img').src = '';
+  }
+  function showNextPhoto(){
+    if (!currentPhotos.length) return;
+    currentPhotoIndex = (currentPhotoIndex + 1) % currentPhotos.length;
+    showCurrentPhoto();
+  }
+  function showPrevPhoto(){
+    if (!currentPhotos.length) return;
+    currentPhotoIndex = (currentPhotoIndex - 1 + currentPhotos.length) % currentPhotos.length;
+    showCurrentPhoto();
   }
 
   document.getElementById('photo-lightbox').addEventListener('click', function(e){
     if (e.target === this) closeLightbox();
   });
   document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+  document.getElementById('lightbox-next').addEventListener('click', function(e){ e.stopPropagation(); showNextPhoto(); });
+  document.getElementById('lightbox-prev').addEventListener('click', function(e){ e.stopPropagation(); showPrevPhoto(); });
+  document.addEventListener('keydown', function(e){
+    if (!document.getElementById('photo-lightbox').classList.contains('active')) return;
+    if (e.key === 'ArrowRight') showNextPhoto();
+    else if (e.key === 'ArrowLeft') showPrevPhoto();
+    else if (e.key === 'Escape') closeLightbox();
+  });
+
+  function deletePhoto(id, itemEl){
+    if (!window.confirm('Excluir essa foto da galeria?')) return;
+    var body = new URLSearchParams();
+    body.append('action', 'delete-photo');
+    body.append('id', id);
+    fetch(SHEETS_ENDPOINT, { method: 'POST', body: body })
+      .then(function(){ loadPhotoGallery(); })
+      .catch(function(err){ console.error('Não foi possível excluir a foto:', err); });
+  }
 
   var lastPhotoIds = null;
 
@@ -910,27 +1141,33 @@
         if (silent && ids === lastPhotoIds) return; // nada novo, evita piscar a tela à toa
         lastPhotoIds = ids;
 
+        var ordered = (list || []).slice().reverse();
+        currentPhotos = ordered;
+
         grid.innerHTML = '';
-        if (!list || !list.length) {
+        if (!ordered.length) {
           loading.style.display = 'block';
           loading.textContent = 'Nenhuma foto ainda — seja o primeiro a compartilhar!';
           return;
         }
         loading.style.display = 'none';
-        list.slice().reverse().forEach(function(p){
+        ordered.forEach(function(p, index){
           var item = document.createElement('div');
           item.className = 'photo-item';
           var rawCaption = p.caption || '';
           var caption = rawCaption.length > 10 ? rawCaption.slice(0, 10) + '...' : rawCaption;
           var name = p.name || '';
           var thumbUrl = driveThumb(p.url, 400);
-          var fullUrl = driveThumb(p.url, 1600);
           item.innerHTML =
             (name ? '<div class="photo-name">' + escapeHtml(name) + '</div>' : '') +
+            '<button class="photo-delete" data-id="' + escapeHtml(String(p.id)) + '" type="button">Excluir</button>' +
             '<button class="photo-thumb-btn" type="button"><img src="' + thumbUrl + '" loading="lazy" alt=""></button>' +
             (caption ? '<div class="photo-caption">' + escapeHtml(caption) + '</div>' : '');
           item.querySelector('.photo-thumb-btn').addEventListener('click', function(){
-            openLightbox(fullUrl, rawCaption);
+            openLightbox(index);
+          });
+          item.querySelector('.photo-delete').addEventListener('click', function(){
+            deletePhoto(p.id, item);
           });
           grid.appendChild(item);
         });
